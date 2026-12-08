@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Afrin Sultana Ema — Computer Science and Engineering student, aspiring web developer.">
+  <title>Afrin Sultana Ema | CSE Student & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a class="brand" href="#home">afrin<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link active" href="#home">Home</a></li><li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li><li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li><li><a class="nav-cta" href="#contact">Let's Talk <span>↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid container">
+        <div class="hero-content reveal">
+          <div class="availability"><span class="pulse"></span> COMPUTER SCIENCE & ENGINEERING STUDENT</div>
+          <p class="hello">Hello, I'm</p>
+          <h1>Afrin Sultana<br><span class="gradient-text">Ema.</span></h1>
+          <div class="role-line">I am a <span id="typedRole">CSE Student</span><span class="cursor">|</span></div>
+          <p class="hero-desc">I’m passionate about technology, web development, and creating digital experiences. I love learning how things work and turning ideas into useful projects.</p>
+          <div class="hero-buttons"><a href="#projects" class="btn primary">Explore Projects <span>↗</span></a><a href="#contact" class="btn secondary">Contact Me</a></div>
+          <div class="hero-social"><span>FIND ME ON</span><a href="#" aria-label="GitHub">GH</a><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="Facebook">f</a></div>
+        </div>
+        <div class="hero-art reveal">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="code-card">
+            <div class="code-top"><div class="window-dots"><i></i><i></i><i></i></div><span>afrin.js</span><span>•••</span></div>
+            <div class="code-body">
+              <p><b>01</b> <span class="purple">const</span> <span class="cyan">developer</span> = {</p>
+              <p><b>02</b> &nbsp; name: <span class="green">'Afrin Ema'</span>,</p>
+              <p><b>03</b> &nbsp; role: <span class="green">'CSE Student'</span>,</p>
+              <p><b>04</b> &nbsp; skills: [</p>
+              <p><b>05</b> &nbsp;&nbsp; <span class="green">'HTML'</span>, <span class="green">'CSS'</span>,</p>
+              <p><b>06</b> &nbsp;&nbsp; <span class="green">'JavaScript'</span></p>
+              <p><b>07</b> &nbsp; ],</p>
+              <p><b>08</b> &nbsp; learning: <span class="green">'Everyday'</span></p>
+              <p><b>09</b> };</p>
+              <p class="code-comment"><b>10</b> // Building my future ✨</p>
+            </div>
+          </div>
+          <div class="float-chip chip-code"><span>⌘</span> Creative Coder</div>
+          <div class="float-chip chip-heart"><span>♥</span> Always Learning</div>
+          <div class="hero-glow"></div>
+        </div>
+      </div>
+      <a class="scroll-down" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-kicker reveal">01 / ABOUT ME</div>
+        <div class="section-title-row reveal"><h2>Curious mind.<br><span class="gradient-text">Creative solutions.</span></h2><p>A little about my journey, interests, and what motivates me.</p></div>
+        <div class="about-layout">
+          <div class="profile-card reveal"><div class="profile-placeholder"> <img src="images/pass.png" alt="Afrin Sultana Ema"></div><div class="profile-caption"><strong>Afrin Sultana Ema</strong><span>CSE Student · Bangladesh</span></div></div>
+          <div class="about-copy reveal"><p class="lead">I’m a Computer Science and Engineering student who enjoys exploring the world of technology and building things for the web.</p><p>I’m developing my foundation in programming, web technologies, and problem-solving. Alongside my academic learning, I’m exploring WordPress, Elementor, and digital marketing to understand how technology can support real people and businesses.</p><p>My goal is to become a skilled developer, keep growing through hands-on projects, and contribute to meaningful digital solutions.</p>
+            <div class="about-facts"><div><strong>01</strong><span>Curious<br>by nature</span></div><div><strong>02</strong><span>Focused on<br>learning</span></div><div><strong>03</strong><span>Building<br>step by step</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-kicker reveal">02 / MY TOOLKIT</div>
+        <div class="section-title-row reveal"><h2>Skills & <span class="gradient-text">technologies.</span></h2><p>My current learning toolkit. I’m continuously improving these skills through practice.</p></div>
+        <div class="skills-layout">
+          <div class="skill-group reveal"><div class="skill-group-icon">⌘</div><h3>Web Development</h3><p>Creating responsive websites and learning front-end development.</p>
+            <div class="skill-bar"><div><span>HTML5</span><b>75%</b></div><i><em style="--level:75%"></em></i></div>
+            <div class="skill-bar"><div><span>CSS3</span><b>65%</b></div><i><em style="--level:65%"></em></i></div>
+            <div class="skill-bar"><div><span>JavaScript</span><b>40%</b></div><i><em style="--level:40%"></em></i></div>
+          </div>
+          <div class="skill-group reveal"><div class="skill-group-icon">✳</div><h3>Tools & Other Skills</h3><p>Tools and complementary skills that support my creative workflow.</p>
+            <div class="skill-bar"><div><span>WordPress</span><b>75%</b></div><i><em style="--level:75%"></em></i></div>
+            <div class="skill-bar"><div><span>Elementor</span><b>70%</b></div><i><em style="--level:70%"></em></i></div>
+            <div class="skill-bar"><div><span>Digital Marketing / SEO</span><b>60%</b></div><i><em style="--level:60%"></em></i></div>
+          </div>
+        </div>
+        <div class="tech-tags reveal"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>WordPress</span><span>Elementor</span><span>MS Office</span><span>Basic Photoshop</span><span>SEO Basics</span></div>
+        <p class="fine-print">Percentages are editable self-assessments, not formal test results.</p>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-kicker reveal">03 / SELECTED WORK</div>
+        <div class="section-title-row reveal"><h2>Projects I've<br><span class="gradient-text">worked on.</span></h2><p>Small steps, practical learning, and ideas brought to life.</p></div>
+        <div class="project-grid">
+          <article class="project-card reveal"><div class="project-visual visual-form"><div class="mock-window"><div class="mock-head"><i></i><i></i><i></i></div><div class="mock-form"><b>Registration Form</b><label>Full Name</label><span></span><label>Email Address</label><span></span><label>Password</label><span></span><button>SUBMIT</button></div></div><span class="visual-number">01</span></div><div class="project-meta"><span>HTML · FORMS</span><span>LEARNING PROJECT</span></div><h3>HTML Registration Form</h3><p>A beginner project to practise HTML structure, form elements, and input fields for personal information.</p><a href="#contact" class="text-link">Discuss project <b>↗</b></a></article>
+          <article class="project-card reveal"><div class="project-visual visual-portfolio"><div class="mini-site"><div class="mini-nav">MY PORTFOLIO <span>☰</span></div><div class="mini-copy"><small>HELLO, I'M</small><b>Creative<br>Developer.</b><i></i></div></div><span class="visual-number">02</span></div><div class="project-meta"><span>WORDPRESS · ELEMENTOR</span><span>WEBSITE CONCEPT</span></div><h3>Personal Portfolio Website</h3><p>A portfolio website concept created while learning WordPress, Astra theme, and Elementor page building.</p><a href="#contact" class="text-link">Discuss project <b>↗</b></a></article>
+          <article class="project-card reveal"><div class="project-visual visual-design"><div class="poster"><small>AFREEN'S</small><b>CREATIVE<br>DESIGN</b><span>IDEAS INTO VISUALS</span></div><span class="visual-number">03</span></div><div class="project-meta"><span>GRAPHIC DESIGN</span><span>CREATIVE PRACTICE</span></div><h3>Social Media Design</h3><p>Creative practice designing social media posts and promotional visuals with a focus on typography and layout.</p><a href="#contact" class="text-link">Discuss project <b>↗</b></a></article>
+        </div>
+        <p class="fine-print">Replace these concept previews with your real screenshots and add live demo or GitHub links when available.</p>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-kicker reveal">04 / EDUCATION</div>
+        <div class="section-title-row reveal"><h2>Learning is a<br><span class="gradient-text">journey.</span></h2><p>My academic background and additional training.</p></div>
+        <div class="education-list">
+          <article class="edu-item reveal"><div class="edu-date">CURRENT</div><div class="edu-main"><h3>Bachelor's Degree in Computer Science & Engineering</h3><p>College Of Business Science & Technology · Mymensingh</p><span>Currently studying</span></div><div class="edu-symbol">01</div></article>
+          <article class="edu-item reveal"><div class="edu-date">2018</div><div class="edu-main"><h3>Secondary School Certificate (SSC)</h3><p>Islami Academy School and College · Science</p><span>GPA 5.00 / 5.00</span></div><div class="edu-symbol">02</div></article>
+          <article class="edu-item reveal"><div class="edu-date">2020</div><div class="edu-main"><h3>Higher Secondary Certificate (HSC)</h3><p>Mymensingh Government College · Science</p><span>GPA 5.00 / 5.00</span></div><div class="edu-symbol">03</div></article>
+          <article class="edu-item reveal"><div class="edu-date">TRAINING</div><div class="edu-main"><h3>Digital Marketing Training</h3><p>Digital marketing fundamentals and online promotion</p><span>Additional learning</span></div><div class="edu-symbol">04</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container">
+        <div class="section-kicker reveal">05 / CONTACT</div>
+        <div class="contact-wrap">
+          <div class="contact-copy reveal"><h2>Have an idea?<br><span class="gradient-text">Let's connect.</span></h2><p>I'm always happy to connect with fellow learners, developers, and people with interesting ideas.</p><div class="contact-detail"><span>✉</span><div><small>EMAIL</small><strong>afreen3362@gmail.com</strong></div></div><div class="contact-detail"><span>☎</span><div><small>PHONE</small><strong>+880 1963-802550</strong></div></div><div class="contact-social"><a href="#">GitHub ↗</a><a href="#">LinkedIn ↗</a><a href="#">Facebook ↗</a></div></div>
+          <form class="contact-form reveal" id="contactForm"><h3>Send me a message</h3><label for="visitorName">Your name</label><input id="visitorName" name="name" placeholder="Name" required><label for="visitorEmail">Email address</label><input id="visitorEmail" name="email" type="email" placeholder="Email" required><label for="visitorMessage">Message</label><textarea id="visitorMessage" name="message" rows="4" placeholder="Tell me about your idea..." required></textarea><button class="btn primary" type="submit">Send Message <span>↗</span></button><p id="formNotice" class="form-notice">Demo form only — connect a form service to receive messages.</p></form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-top"><a class="brand" href="#top">afrin<span>.</span></a><p>Designed with curiosity and a little bit of code.</p><a href="#top" class="back-top">BACK TO TOP ↑</a></div><div class="footer-bottom">© <span id="year"></span> Afrin Sultana Ema. All rights reserved.</div></footer>
+</body>
+</html>
